@@ -4,6 +4,6 @@
   "changelog": "Seky Client v4.70.3\n- Updated to Beeper 4.70.3\n- Plus-Plus, 999 merged chats, custom icons, OTA\n- Merged-chat wake fix (backfill + 999 limit)",
   "download_url": "https://github.com/ItxFilas/mod-updates/releases/latest/download/BeeperModded.apk",
   "announcement": "Seky Client 4.70.3 is now available!",
-  "sha256": "431da4d66d425108840b6514b9e019bca129072c157463294a7461325f1abb69",
-  "size_bytes": 207257947
+  "sha256": "dad93c239bb660f19c6ff97210e03a3eb1a103871ac56478a27b120fb9b4f268",
+  "size_bytes": 208390691
 }
